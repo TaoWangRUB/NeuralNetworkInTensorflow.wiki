@@ -11,3 +11,4 @@ During the training process, a big data chunk is usually divided into small batc
 
 3. Build the NN using the low level API of TensorFlow
 Detailed implementation could be found in the script simple_neural_network.py
+![Graph](https://drive.google.com/open?id=1E-fRlFURHRs96P9hB0RZ9lyS0FmcZKNP)
